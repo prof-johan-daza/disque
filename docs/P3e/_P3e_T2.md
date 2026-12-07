@@ -182,6 +182,8 @@
               <td style="vertical-align: middle">
                 <p><em>Fiche</em>&nbsp;: <a href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/004_3e4P1.pdf"><em>Description d’un mouvement (3e4 P1)</em></a></p>
                 <p><em>Fiche</em>&nbsp;: <a href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/004_3e4P2.pdf"><em>Description d’un mouvement (3e4 P2)</em></a></p>
+                <p><em>Exercice type brevet</em>&nbsp;: <a href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/005_3e4P1.pdf"><em>Saut en parachute (3e4 P1)</em></a></p>
+                <p><em>Exercice type brevet</em>&nbsp;: <a href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/005_3e4P2.pdf"><em>Saut en parachute (3e4 P2)</em></a></p>
               </td>
             </tr>
           </tbody>
@@ -191,6 +193,7 @@
     <tr>
       <td colspan="2">
         <p><em><strong>Corrigé</strong>&nbsp;: <a class="lien-vert" href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/004_C.pdf">Description d’un mouvement</a></em></p>
+        <p><em><strong>Corrigé</strong>&nbsp;: <a class="lien-vert" href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/005_C.pdf">Saut en parachute (exercice type brevet)</a></em></p>
       </td>
     </tr>
   </tbody>
