@@ -150,3 +150,48 @@
     </tr>
   </tbody>
 </table>
+
+## 7 décembre 2026
+
+<table class="progression">
+  <colgroup>
+    <col style="width: 50%">
+    <col style="width: 50%">
+  </colgroup>
+  <thead>
+    <tr>
+      <td class="theme" colspan="2">Thème III&nbsp;: Mouvement et interactions.</td>
+    </tr>
+    <tr>
+      <th>Notions du programme</th>
+      <th>Activités possibles</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <p>I. Nécessité d’un référentiel d’étude.</p>
+        <p>II. Trajectoire d’un point mobile.</p>
+        <p>III. Vitesse moyenne et vitesse instantanée.</p>
+        <p>IV. Relativité du mouvement.</p>
+      </td>
+      <td>
+        <table class="encadre">
+          <tbody>
+            <tr>
+              <td style="vertical-align: middle">
+                <p><em>Fiche</em>&nbsp;: <a href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/004_3e4P1.pdf"><em>Description d’un mouvement (3e4 P1)</em></a></p>
+                <p><em>Fiche</em>&nbsp;: <a href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/004_3e4P2.pdf"><em>Description d’un mouvement (3e4 P2)</em></a></p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <p><em><strong>Corrigé</strong>&nbsp;: <a class="lien-vert" href="https://prof-johan-daza.github.io/disque/local/DOCX/3eT2/004_C.pdf">Description d’un mouvement</a></em></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
