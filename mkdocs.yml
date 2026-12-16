@@ -47,6 +47,7 @@ nav:
       - 'Premier trimestre': P5e/_P5e_T1.md
       - 'Deuxième trimestre': P5e/_P5e_T2.md
       - 'Troisième trimestre': P5e/_P5e_T3.md
+  - '.': imprimer.md
 
 markdown_extensions:
 
